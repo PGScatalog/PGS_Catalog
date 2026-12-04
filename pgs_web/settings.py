@@ -111,6 +111,10 @@ MIDDLEWARE = [
     'django.contrib.redirects.middleware.RedirectFallbackMiddleware',
 ]
 
+if PGS_ON_LIVE_SITE:
+    # After security middleware
+    MIDDLEWARE.insert(1, 'catalog.middleware.redirect_domain.RedirectToDefaultDomainMiddleware')
+
 
 # ----------------------------- #
 # Content Security Policy (CSP) #
