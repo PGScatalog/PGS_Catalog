@@ -1,6 +1,6 @@
 from urllib.parse import urlparse
 
-from django.http import HttpResponseRedirect, HttpResponsePermanentRedirect
+from django.http import HttpResponsePermanentRedirect
 from pgs_web import constants
 
 
@@ -40,7 +40,6 @@ class RedirectToDefaultDomainMiddleware:
             and host != self.default_host
             and not request.path.startswith("/_ah/")  # App Engine health checks, warmup
         ):
-            # 302 for testing, switch to HttpResponsePermanentRedirect for final
-            return HttpResponseRedirect(f"{self.default_url}{request.get_full_path()}")
+            return HttpResponsePermanentRedirect(f"{self.default_url}{request.get_full_path()}")
 
         return self.get_response(request)
