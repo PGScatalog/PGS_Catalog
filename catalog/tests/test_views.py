@@ -21,7 +21,7 @@ class EFOTraitDataTest(CurationTestCase):
         pub = Publication.objects.create(num=350,date_publication=d_pub,PMID=12340,journal='Nature')
 
         trait_1 = EFOTrait.objects.create(id='EFO_0000292',label='bladder carcinoma')
-        trait_2 = EFOTrait.objects.create(id='EFO_0000305',label='breast carcinoma')
+        trait_2 = EFOTrait.objects.create(id='MONDO_0004989',label='breast carcinoma')
         trait_3 = EFOTrait.objects.create(id='EFO_0000378',label='coronary artery disease')
         trait_4 = EFOTrait.objects.create(id='EFO_0000000',label='Not defined')
 

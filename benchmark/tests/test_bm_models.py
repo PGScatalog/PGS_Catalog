@@ -9,7 +9,7 @@ test_sample_number = 4 #5
 cohort_name = "ABC"
 cohort_desc = "Cohort description"
 
-efo_id = 'EFO_0000305'
+efo_id = 'MONDO_0004989'
 efo_name = 'breast carcinoma'
 efo_desc = 'A carcinoma that arises from epithelial cells of the breast [MONDO: DesignPattern]'
 

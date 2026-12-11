@@ -53,7 +53,7 @@
 },
 {
     "model": "catalog.efotrait",
-    "pk": "EFO_0000305",
+    "pk": "MONDO_0004989",
     "fields": {
         "label": "breast carcinoma",
         "description": "A carcinoma that arises from epithelial cells of the breast [MONDO: DesignPattern]",
@@ -207,7 +207,7 @@
         ],
         "samples_training": [],
         "trait_efo": [
-            "EFO_0000305"
+            "MONDO_0004989"
         ]
     }
 },
@@ -295,7 +295,7 @@
 },
 {
     "model": "catalog.efotrait_ontology",
-    "pk": "EFO_0000305",
+    "pk": "MONDO_0004989",
     "fields": {
         "label": "breast carcinoma",
         "description": "A carcinoma that arises from epithelial cells of the breast [MONDO: DesignPattern]",
@@ -329,11 +329,11 @@
         "colour": "#BC80BD",
         "parent": "neoplasm",
         "efotraits": [
-            "EFO_0000305",
+            "MONDO_0004989",
             "MONDO_0007254"
         ],
         "efotraits_ontology": [
-            "EFO_0000305",
+            "MONDO_0004989",
             "MONDO_0007254"
         ]
     }

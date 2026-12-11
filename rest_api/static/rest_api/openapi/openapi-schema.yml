@@ -369,7 +369,7 @@ components:
         id:
           type: string
           description: "A trait identifier that links to an Ontology (e.g. EFO), and NHGRI-EBI GWAS catalog."
-          example: "EFO_0000305"
+          example: "MONDO_0004989"
         label:
           type: string
           description: "Trait label/name"
@@ -381,7 +381,7 @@ components:
         url:
           type: string
           description: "External link to the EFO entry"
-          example: "https://www.ebi.ac.uk/efo/EFO_0000305"
+          example: "https://www.ebi.ac.uk/efo/MONDO_0004989"
         trait_categories:
           type: array
           description: "List of trait categories associated with the trait"
@@ -2032,13 +2032,13 @@ paths:
         You can choose to filter the results of this endpoint to a specified list of traits by providing a list of ontology IDs in one of two ways:
         1. A comma-seperated list of ontology IDs in the request URL (this will not work for larger queries), e.g.:
         ```
-        https://www.pgscatalog.org/rest/trait/all?filter_ids=EFO_0000305,MONDO_0005010
+        https://www.pgscatalog.org/rest/trait/all?filter_ids=MONDO_0004989,MONDO_0005010
         ```
-        2. A json-formatted list of IDs, e.g.: `{ "filter_ids" : ["EFO_0000305","MONDO_0005010"] }`. Example with curl:
+        2. A json-formatted list of IDs, e.g.: `{ "filter_ids" : ["MONDO_0004989","MONDO_0005010"] }`. Example with curl:
         ```
-        curl -X GET 'https://www.pgscatalog.org/rest/trait/all' -H 'Content-type:application/json' -d '{ "filter_ids" : ["EFO_0000305", "MONDO_0005010"] }'
+        curl -X GET 'https://www.pgscatalog.org/rest/trait/all' -H 'Content-type:application/json' -d '{ "filter_ids" : ["MONDO_0004989", "MONDO_0005010"] }'
         ```
-        The 2 parameters can be used in JSON: `{ "filter_ids" : ["EFO_0000305","MONDO_0005010"], "include_child_associated_pgs_ids" : 1 }`
+        The 2 parameters can be used in JSON: `{ "filter_ids" : ["MONDO_0004989","MONDO_0005010"], "include_child_associated_pgs_ids" : 1 }`
       parameters:
         - in: query
           name: filter_ids
@@ -2050,8 +2050,8 @@ paths:
             trait_ids_sel:
               summary: Select an example or type ontology ID(s) - click on 'Try it out' first
             trait_ids_1:
-              summary: 'EFO_0000305, MONDO_0005010'
-              value: 'EFO_0000305,MONDO_0005010'
+              summary: 'MONDO_0004989, MONDO_0005010'
+              value: 'MONDO_0004989,MONDO_0005010'
             pgs_ids_2:
               summary: 'EFO_0000400, EFO_0004340, MONDO_0007576'
               value: 'EFO_0000400,EFO_0004340,MONDO_0007576'
@@ -2128,7 +2128,7 @@ paths:
 
         Example of request:
         ```
-        https://www.pgscatalog.org/rest/trait/EFO_0000305
+        https://www.pgscatalog.org/rest/trait/MONDO_0004989
         ```
       parameters:
         - name: trait_id
@@ -2137,8 +2137,8 @@ paths:
           description: 'Ontology ID (e.g. from EFO, HP or MONDO) with the format "EFO_XXXX"'
           examples:
             efo_1:
-              summary: EFO_0000305 - breast carcinoma
-              value: "EFO_0000305"
+              summary: MONDO_0004989 - breast carcinoma
+              value: "MONDO_0004989"
             efo_2:
               summary: MONDO_0005010 - coronary artery disease
               value: "MONDO_0005010"
