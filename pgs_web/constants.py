@@ -72,7 +72,7 @@ USEFUL_URLS = {
     'EPMC_REST_SEARCH'  : 'https://www.ebi.ac.uk/europepmc/webservices/rest/search'
 }
 
-SEARCH_EXAMPLES = ['breast cancer', 'glaucoma', 'BMI', 'EFO_0001645']
+SEARCH_EXAMPLES = ['breast cancer', 'glaucoma', 'BMI', 'MONDO_0005010']
 
 DISCLAIMERS = {
     'performance': """The performance metrics are displayed as reported by the source studies.

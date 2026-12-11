@@ -24,7 +24,7 @@ class BrowseEndpointTest(APITestCase):
     # Data example
     filter_ids = 'filter_ids'
     cohorts_list = ['ABC','DEF']
-    traits_list = ['EFO_0000305','EFO:0000305','efo:0000305','efo_0000305','MONDO_0007254']
+    traits_list = ['MONDO_0004989','MONDO:0004989','mondo:0004989','mondo_0004989','MONDO_0007254']
     performances_list = ['PPM000001','PPM000002']
     publications_list = ['PGP000001','pgp000002']
     sampleset_list = ['PSS000001','PSS000002']

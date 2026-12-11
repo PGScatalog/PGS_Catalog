@@ -371,7 +371,7 @@ class UpdateEFO:
         Create TraitCategory instance if it doesn't exist in the DB
         and add the trait to the list of traits associated with the trait category
         > Parameters:
-            - trait_id: Ontology trait identifier (e.g. EFO_0001645)
+            - trait_id: Ontology trait identifier (e.g. MONDO_0005010)
             - categories_list: List of category labels associated with the trait
         > Return: None
         '''

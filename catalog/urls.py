@@ -19,7 +19,7 @@ urlpatterns = [
     # e.g.: /publication/PGP000001/
     path('publication/<str:pub_id>/', views.pgp, name='Publication'),
 
-    # e.g.: /trait/EFO_0000305/
+    # e.g.: /trait/MONDO_0004989/
     path('trait/<str:efo_id>/', views.efo, name='Polygenic Trait'),
 
     # e.g.: /sampleset/PSS000001/
